@@ -1,0 +1,43 @@
+body {
+    font-family: 'Georgia', serif;
+    background-color: #f5f1e9;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#add-book input {
+    padding: 8px;
+    margin-right: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+#add-book button {
+    padding: 8px 12px;
+    border-radius: 4px;
+    border: none;
+    background-color: #b5651d;
+    color: white;
+    cursor: pointer;
+}
+
+#book-list ul {
+    list-style: none;
+    padding: 0;
+}
+
+#book-list li {
+    background: #fff8f0;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
