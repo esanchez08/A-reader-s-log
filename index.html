@@ -7,22 +7,28 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div class="container">
     <header>
-        <h1>📚 Cozy Reading Tracker</h1>
+        <h1>A Reader's Log 🪵</h1>
     </header>
-
     <main>
         <section id="add-book">
             <input type="text" id="book-title" placeholder="Book title">
             <button id="add-btn">Add Book</button>
-        </section>
-
-        <section id="book-list">
-            <h2>Your Books</h2>
-            <ul id="books"></ul>
-        </section>
+        <section id="review-box">
+            <h2>Write a Review</h2>
+            <textarea id="review-text" placeholder="What did you think of the book?" rows="5"></textarea>
+            <button id="submit-review">Submit Review</button>
+            <div id="star-rating">
+                <span class="star" data-value="1">☆</span>
+                <span class="star" data-value="2">☆</span>
+                <span class="star" data-value="3">☆</span>
+                <span class="star" data-value="4">☆</span>
+                <span class="star" data-value="5">☆</span>
+            </div>
+      </section>
     </main>
-
+    </div>
     <script src="script.js"></script>
 </body>
 </html>

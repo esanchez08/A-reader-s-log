@@ -8,14 +8,31 @@ body {
     padding: 20px;
 }
 
+.container {
+    max-width: 600px;          /* limits the width of the box */
+    margin: 0 auto;             /* centers it horizontally */
+    padding: 20px;              /* space inside the box */
+    background-color: #fff8f0;  /* soft cozy background */
+    border-radius: 15px;        /* rounded corners */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15); /* soft shadow for depth */
+}
+
+
 header {
     text-align: center;
     margin-bottom: 20px;
 }
 
+#add-book {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
 #add-book input {
     padding: 8px;
-    margin-right: 8px;
     border-radius: 4px;
     border: 1px solid #ccc;
 }
@@ -29,15 +46,56 @@ header {
     cursor: pointer;
 }
 
-#book-list ul {
+
+#review-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#review-text {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    resize: vertical;
+    font-family: 'Patrick Hand', cursive; 
+}
+
+#submit-review {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background-color: #b5651d;
+    color: white;
+    cursor: pointer;
+}
+
+#reviews-list ul {
     list-style: none;
     padding: 0;
 }
 
-#book-list li {
-    background: #fff8f0;
-    margin: 5px 0;
-    padding: 10px;
-    border-radius: 6px;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+#reviews-list li {
+    background: #fff4e6;
+    margin: 8px 0;
+    padding: 12px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+#star-rating {
+    display: flex;
+    gap: 5px;
+    font-size: 24px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+.star {
+    transition: color 0.2s;
+}
+
+.star.filled {
+    color: #f5a623; /* warm golden star */
 }
